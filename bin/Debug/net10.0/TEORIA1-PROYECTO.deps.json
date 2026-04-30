@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "TEORIA1-PROYECTO/1.0.0": {
+        "runtime": {
+          "TEORIA1-PROYECTO.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TEORIA1-PROYECTO/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

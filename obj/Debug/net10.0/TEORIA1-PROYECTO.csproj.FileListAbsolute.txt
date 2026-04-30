@@ -1,0 +1,14 @@
+C:\Ingenieria de Sistemas\Csharp\TEORIA1-PROYECTO\bin\Debug\net10.0\TEORIA1-PROYECTO.exe
+C:\Ingenieria de Sistemas\Csharp\TEORIA1-PROYECTO\bin\Debug\net10.0\TEORIA1-PROYECTO.deps.json
+C:\Ingenieria de Sistemas\Csharp\TEORIA1-PROYECTO\bin\Debug\net10.0\TEORIA1-PROYECTO.runtimeconfig.json
+C:\Ingenieria de Sistemas\Csharp\TEORIA1-PROYECTO\bin\Debug\net10.0\TEORIA1-PROYECTO.dll
+C:\Ingenieria de Sistemas\Csharp\TEORIA1-PROYECTO\bin\Debug\net10.0\TEORIA1-PROYECTO.pdb
+C:\Ingenieria de Sistemas\Csharp\TEORIA1-PROYECTO\obj\Debug\net10.0\TEORIA1-PROYECTO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Ingenieria de Sistemas\Csharp\TEORIA1-PROYECTO\obj\Debug\net10.0\TEORIA1-PROYECTO.AssemblyInfoInputs.cache
+C:\Ingenieria de Sistemas\Csharp\TEORIA1-PROYECTO\obj\Debug\net10.0\TEORIA1-PROYECTO.AssemblyInfo.cs
+C:\Ingenieria de Sistemas\Csharp\TEORIA1-PROYECTO\obj\Debug\net10.0\TEORIA1-PROYECTO.csproj.CoreCompileInputs.cache
+C:\Ingenieria de Sistemas\Csharp\TEORIA1-PROYECTO\obj\Debug\net10.0\TEORIA1-PROYECTO.dll
+C:\Ingenieria de Sistemas\Csharp\TEORIA1-PROYECTO\obj\Debug\net10.0\refint\TEORIA1-PROYECTO.dll
+C:\Ingenieria de Sistemas\Csharp\TEORIA1-PROYECTO\obj\Debug\net10.0\TEORIA1-PROYECTO.pdb
+C:\Ingenieria de Sistemas\Csharp\TEORIA1-PROYECTO\obj\Debug\net10.0\TEORIA1-PROYECTO.genruntimeconfig.cache
+C:\Ingenieria de Sistemas\Csharp\TEORIA1-PROYECTO\obj\Debug\net10.0\ref\TEORIA1-PROYECTO.dll
